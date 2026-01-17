@@ -1,0 +1,142 @@
+<resources>
+        <string name="back">Back</string>
+        <string name="profile_picture">Profile Picture</string>
+        <string name="email">Email</string>
+        <string name="hint_email">Enter email</string>
+        <string name="password">Password</string>
+        <string name="hint_password">Enter password</string>
+        <string name="save">Save</string>
+
+        <string name="app_name">Fashion Shopping</string>
+
+        <string name="title_match_style">Match Your Style</string>
+        <string name="add_to_cart">Add to Cart</string>
+
+        <string name="product_1_name">Brown White Set</string>
+        <string name="product_1_price">$100.00</string>
+
+        <string name="product_2_name">Black White Set</string>
+        <string name="product_2_price">$250.00</string>
+
+        <string name="product_3_name">Brown Black Set</string>
+        <string name="product_3_price">$150.00</string>
+
+        <string name="product_4_name">Blue White Dress</string>
+        <string name="product_4_price">$300.00</string>
+
+                <!-- Product Page -->
+                <string name="product_detail_title">Product Details</string>
+                <string name="product_name_sample">Blue and White Womens Dress</string>
+                <string name="product_price_sample">$17.50</string>
+
+                <!-- Description -->
+                <string name="description_title">Product Description:</string>
+                <string name="product_description">Elegant womens dress made from soft material, comfortable for casual and formal occasions.</string>
+
+                <!-- Product Details -->
+                <string name="product_detail_section">Product Details:</string>
+                <string name="detail_material">• Material: Premium Cotton</string>
+                <string name="detail_color">• Color: Blue with white accents</string>
+                <string name="detail_model">• Style: Fit to body</string>
+
+                <!-- Product Benefits -->
+                <string name="product_benefit_section">Product Benefits:</string>
+                <string name="benefit_1">✓ Sweat-absorbent material</string>
+                <string name="benefit_2">✓ Color does not fade easily</string>
+                <string name="benefit_3">✓ Comfortable to wear all day</string>
+
+                <!-- Payment Page -->
+                <string name="payment_method_title">Payment Method</string>
+                <string name="bank_transfer_title">BANK TRANSFER</string>
+                <string name="bank_transfer_method">Bank Transfer</string>
+                <string name="bank_auto_payment">Automatic Payment</string>
+                <string name="payment_success">Payment Successful</string>
+
+                <!-- Buyer Details -->
+                <string name="buyer_detail_title">Buyer Details</string>
+                <string name="buyer_name_label">Name</string>
+                <string name="buyer_email_label">Email</string>
+                <string name="buyer_phone_label">Phone Number</string>
+                <string name="buyer_address_label">Address</string>
+
+                <!-- Button -->
+                <string name="back_to_home">Back to Home</string>
+
+                <string name="cod_title">COD PAY (ON DELIVERY)</string>
+                <string name="cod_method">Pay on Delivery</string>
+
+                <!-- Payment Details -->
+                <string name="payment_detail_title">Payment Details</string>
+                <string name="subtotal_order">Order Subtotal</string>
+                <string name="subtotal_shipping">Shipping Subtotal</string>
+                <string name="service_fee">Service Fee</string>
+                <string name="shipping_discount">Shipping Discount</string>
+                <string name="total_payment">Total:</string>
+
+                <!-- Example Amounts -->
+                <string name="subtotal_example">Rp250,000</string>
+                <string name="shipping_example">Rp3,500</string>
+                <string name="service_fee_example">Rp2,000</string>
+                <string name="discount_example">-Rp3,500</string>
+                <string name="total_example">Rp252,500</string>
+
+                <!-- Button -->
+                <string name="pay_button">Pay</string>
+
+                <!-- Page Title -->
+                <string name="cart_title">My Cart</string>
+
+                <!-- Example Product Name and Price -->
+                <string name="product_name_example">Blue and White Womens Dress</string>
+                <string name="product_price_example">Rp 250,000</string>
+
+                <!-- Total -->
+                <string name="total_price_example">Rp 250,000</string>
+
+                <!-- Button -->
+                <string name="checkout_button">Checkout</string>
+
+                <!-- Quantity Control -->
+                <string name="quantity">1</string>
+
+        <!-- Page Title -->
+        <string name="title_payment_method">Payment Method</string>
+
+        <!-- Payment Options -->
+
+        <string name="cod_desc">Pay on Delivery</string>
+
+        <!-- Payment Details -->
+        <string name="payment_details_title">Payment Details</string>
+        <string name="discount_shipping">Shipping Discount</string>
+        <string name="total_label">Total:</string>
+
+        <!-- Button -->
+        <string name="btn_pay">Pay</string>
+
+        <!-- Price Format -->
+        <string name="price_format">Rp%s</string>
+
+        <string name="bank_transfer_desc">Transfer Bank</string>
+
+        <!-- Header -->
+        <string name="title_profile">Profile</string>
+
+        <!-- Labels Form -->
+        <string name="label_name">Name</string>
+        <string name="label_email">Email</string>
+        <string name="label_phone">Phone Number</string>
+        <string name="label_address">Address</string>
+        <string name="change_photo">Change Profile Photo</string>
+
+        <!-- Buttons -->
+        <string name="btn_save_profile">Save Changes</string>
+        <string name="btn_logout">Logout</string>
+
+        <!-- Content Description -->
+        <string name="desc_profile_photo">Profile photo</string>
+        <string name="desc_edit_photo">Edit photo</string>
+
+
+
+</resources>

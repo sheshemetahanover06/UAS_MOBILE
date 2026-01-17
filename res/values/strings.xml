@@ -1,0 +1,145 @@
+<resources>
+        <string name="back">Kembali</string>
+        <string name="profile_picture">Foto Profil</string>
+        <string name="email">Email</string>
+        <string name="hint_email">Masukkan email</string>
+        <string name="password">Password</string>
+        <string name="hint_password">Masukkan password</string>
+        <string name="save">Simpan</string>
+
+        <string name="app_name">Belanja Fashion</string>
+
+        <string name="title_match_style">Cocokkan Dengan Gaya Anda</string>
+        <string name="add_to_cart">Tambah ke Keranjang</string>
+
+        <string name="product_1_name">Set Coklat Putih</string>
+        <string name="product_1_price">Rp100.000</string>
+
+        <string name="product_2_name">Set Hitam Putih</string>
+        <string name="product_2_price">Rp250.000</string>
+
+        <string name="product_3_name">Set Coklat Hitam</string>
+        <string name="product_3_price">Rp150.000</string>
+
+        <string name="product_4_name">Dress Biru Putih</string>
+        <string name="product_4_price">Rp300.000</string>
+
+
+                <!-- Halaman Produk -->
+                <string name="product_detail_title">Detail Produk</string>
+                <string name="product_name_sample">Dress Wanita Biru Putih</string>
+                <string name="product_price_sample">Rp. 250.000</string>
+
+                <!-- Deskripsi -->
+                <string name="description_title">Deskripsi Produk:</string>
+                <string name="product_description">Dress wanita dengan desain elegan dan bahan lembut yang nyaman dipakai untuk acara santai maupun formal.</string>
+
+                <!-- Detail Produk -->
+                <string name="product_detail_section">Detail Produk:</string>
+                <string name="detail_material">• Bahan: Katun premium</string>
+                <string name="detail_color">• Warna: Biru dengan detail putih</string>
+                <string name="detail_model">• Model: Fit to body</string>
+
+                <!-- Keuntungan Produk -->
+                <string name="product_benefit_section">Keuntungan Produk:</string>
+                <string name="benefit_1">✓ Bahan dapat menyerap keringat</string>
+                <string name="benefit_2">✓ Warna tidak mudah pudar</string>
+                <string name="benefit_3">✓ Nyaman dipakai seharian</string>
+
+                <!-- Halaman Pembayaran -->
+                <string name="payment_method_title">Metode Pembayaran</string>
+                <string name="bank_transfer_title">BANK TRANSFER</string>
+                <string name="bank_transfer_method">Transfer Bank</string>
+                <string name="bank_auto_payment">Bayar Otomatis</string>
+                <string name="payment_success">Pembayaran Berhasil</string>
+
+                <!-- Detail Pembeli -->
+                <string name="buyer_detail_title">Detail Pembeli</string>
+                <string name="buyer_name_label">Nama</string>
+                <string name="buyer_email_label">Email</string>
+                <string name="buyer_phone_label">No Handphone</string>
+                <string name="buyer_address_label">Alamat</string>
+
+                <!-- Tombol -->
+                <string name="back_to_home">Kembali Ke Beranda</string>
+
+                <string name="cod_title">COD BAYAR (DITEMPAT)</string>
+                <string name="cod_method">Bayar Ditempat</string>
+
+                <!-- Rincian Pembayaran -->
+                <string name="payment_detail_title">Rincian Pembayaran</string>
+                <string name="subtotal_order">Subtotal Pesanan</string>
+                <string name="subtotal_shipping">Subtotal Pengiriman</string>
+                <string name="service_fee">Biaya Layanan</string>
+                <string name="shipping_discount">Diskon Pengiriman</string>
+                <string name="total_payment">Total:</string>
+
+                <!-- Contoh nominal default -->
+                <string name="subtotal_example">Rp250.000</string>
+                <string name="shipping_example">Rp3.500</string>
+                <string name="service_fee_example">Rp2.000</string>
+                <string name="discount_example">-Rp3.500</string>
+                <string name="total_example">Rp252.500</string>
+
+                <!-- Tombol -->
+                <string name="pay_button">Bayar</string>
+
+                <!-- Judul Halaman -->
+                <string name="cart_title">Keranjang Ku</string>
+
+                <!-- Contoh Nama Produk dan Harga -->
+                <string name="product_name_example">Dress Wanita Biru Putih</string>
+                <string name="product_price_example">Rp. 250.000</string>
+
+                <!-- Total -->
+                <string name="total_label">Total:</string>
+                <string name="total_price_example">Rp. 250.000</string>
+
+                <!-- Tombol -->
+                <string name="checkout_button">CheckOut</string>
+
+                <!-- Kontrol Kuantitas -->
+                <string name="quantity">1</string>
+
+        <!-- Judul Halaman -->
+        <string name="title_payment_method">Metode Pembayaran</string>
+
+        <!-- Pilihan Metode Pembayaran -->
+        <string name="cod_desc">Bayar Ditempat</string>
+
+        <!-- Rincian Pembayaran -->
+        <string name="payment_details_title">Rincian Pembayaran</string>
+
+        <string name="discount_shipping">Diskon Pengiriman</string>
+
+
+        <!-- Tombol -->
+        <string name="btn_pay">Bayar</string>
+
+        <!-- Format harga -->
+        <string name="price_format">Rp%s</string>
+
+        <string name="bank_transfer_desc">Bank Transfer</string>
+
+        <!-- Header -->
+        <string name="title_profile">Profil</string>
+
+        <!-- Labels Form -->
+        <string name="label_name">Nama</string>
+        <string name="label_email">Email</string>
+        <string name="label_phone">No Handphone</string>
+        <string name="label_address">Alamat</string>
+        <string name="change_photo">Ubah Foto Profil</string>
+
+        <!-- Buttons -->
+        <string name="btn_save_profile">Simpan Perubahan</string>
+        <string name="btn_logout">Logout</string>
+
+        <!-- Content Description -->
+        <string name="desc_profile_photo">Foto profil</string>
+        <string name="desc_edit_photo">Ubah foto</string>
+
+</resources>
+
+
+
